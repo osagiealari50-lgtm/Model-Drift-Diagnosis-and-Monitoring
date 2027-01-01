@@ -33,8 +33,5 @@ Using Z-score thresholds calculated from `reference_window.csv` (`OK`: $Z < 2.0$
 * `docs/` — Model handover documentation (`handover_note_v1.md`) and factory event log (`plant_change_log.md`).
 * `requirements.txt` — Python dependencies required to reproduce the analysis.
 
-## How to Run
-1. Clone this repository:
-   ```bash
-   git clone https://github.com<your-username>/Task-4-Model-Drift-Diagnosis-and-Monitoring.git
-   cd Task-4-Model-Drift-Diagnosis-and-Monitoring
+ ## Author Name
+ ALARI DAVID OSAGIE
